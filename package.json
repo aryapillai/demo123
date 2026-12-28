@@ -1,0 +1,13 @@
+
+{
+    "name": "devsecops-demo",
+    "version": "1.0.0",
+    "description": "Node.js DevSecOps demo application",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js"
+    },
+    "dependencies": {
+        "express": "^4.21.2"
+    }
+}
