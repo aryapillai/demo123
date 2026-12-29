@@ -1,17 +1,11 @@
-
 const express = require("express");
 
 const app = express();
 
-app.get("/user", function (req, res) {
-    const user = req.query.user;
-
-    console.log("User is: " + user);
-
-    // Intentional security issue for SonarQube demo
-    eval(user);
-
-    res.send("User: " + user);
+app.get("/", function(req, res) {
+    res.send("Hello DevSecOps");
 });
 
-app.listen(3000);
+app.listen(3000, function() {
+    console.log("Server running on port 3000");
+});
